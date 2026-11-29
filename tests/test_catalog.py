@@ -142,12 +142,22 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(any("activity should be active" in e for e in self.check()))
 
     def test_bad_or_future_commit_dates_fail(self):
-        for value in ("not-a-date", "2026-10-02T00:00:00Z", "2026-09-30T00:00:00"):
+        record = self.audit["repositories"][0]
+        checked = dt.datetime.fromisoformat(
+            record.get("checked_at", self.audit["checked_at"]).replace("Z", "+00:00")
+        )
+        future = (checked + dt.timedelta(days=1)).isoformat()
+        cases = (
+            ("not-a-date", "Invalid isoformat string"),
+            (future, "invalid or future commit timestamp"),
+            ("2026-09-30T00:00:00", "invalid or future commit timestamp"),
+        )
+        for value, message in cases:
             with self.subTest(value=value):
                 audit = copy.deepcopy(self.audit)
-                record = next(r for r in audit["repositories"] if r["activity"] == "inactive")
-                record["last_commit_at"] = value
-                self.assertTrue(self.check(audit=audit))
+                audit["repositories"][0]["last_commit_at"] = value
+                errors = self.check(audit=audit)
+                self.assertTrue(any(record["repository"] in e and message in e for e in errors), errors)
 
     def test_unavailable_source_has_no_invented_commit(self):
         record = {
