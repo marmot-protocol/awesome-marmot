@@ -145,7 +145,8 @@ class CatalogTests(unittest.TestCase):
         for value in ("not-a-date", "2026-10-02T00:00:00Z", "2026-09-30T00:00:00"):
             with self.subTest(value=value):
                 audit = copy.deepcopy(self.audit)
-                audit["repositories"][0]["last_commit_at"] = value
+                record = next(r for r in audit["repositories"] if r["activity"] == "inactive")
+                record["last_commit_at"] = value
                 self.assertTrue(self.check(audit=audit))
 
     def test_unavailable_source_has_no_invented_commit(self):
