@@ -19,9 +19,10 @@ Changed implementations were read against the previous evidence. Protocol genera
 
 ## Material updates
 
+- **Layout:** the main catalog now lists Marmot v2 projects, closed-source apps and supporting tools. All Marmot v1 projects, active or not, moved to a collapsed Archive section with the archived projects. The checker enforces this placement.
 - **Sovran** removed its White Noise chat and vendored marmot-ts on 2026-11-23 in [commit 55042f24](https://github.com/SovranBitcoin/Sovran/commit/55042f2447dc475173b7848400f311c85b0df81d). The current head has no Marmot code, so the entry moved to the archived section with its [former integration](https://github.com/SovranBitcoin/Sovran/blob/7b32dbe390869ad0c660a8cd16eb52c6b5164dc4/app/vendor/marmot-ts/package.json) as historical source.
 - **Burrow and Botburrow** are active again. Burrow's only new commit changes Android release signing. Botburrow's commits update dependencies and CI. Both keep their legacy engine pins and stay v1.
-- **ZapBook and CodeDeck Next** last committed on 2026-08-08 and 2026-08-10, outside the 90-day window, and moved to the inactive section.
+- **ZapBook and CodeDeck Next** last committed on 2026-08-08 and 2026-08-10, outside the 90-day window, and are now listed as inactive.
 - **White Noise for Android, iOS and macOS** now use `develop` as the default branch. **Wizard Messenger** moved from `feature/unified-inbox` to `main`, which carries the same MDK engine provenance.
 - **peoples.chat** and **qntx/marmot** now pin MDK 0.19.0. **marmish** released v0.3.1 with streaming, rsync remote-shell use and resumable copy.
 - **iLCHON** removed its relay-capture document from the current head. The record keeps the lockfile at the current head and cites the capture at its earlier commit.
