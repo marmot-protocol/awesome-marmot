@@ -6,7 +6,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 
 | 💬 Client apps | 📚 SDKs and libraries | 🤖 Agent integrations |
 | :---: | :---: | :---: |
-| **36** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **17** [integrations](#agents-and-automation) |
+| **41** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **17** [integrations](#agents-and-automation) |
 
 ## Start here
 
@@ -18,7 +18,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 | Connect an agent | [Hermes, OpenClaw, Codex, Claude Code, OpenCode, Pi, Goose](#agents-and-automation) |
 | Build an app | [SDKs and libraries](#sdks-and-libraries) |
 
-[Older projects](#no-recent-public-commits) · [Archived projects](#archived-and-superseded)
+[No recent commits](#no-recent-public-commits) · [Marmot v1 and archived projects](#archive)
 
 ## Marmot v2 · recently updated
 
@@ -27,6 +27,11 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [Boop](https://github.com/orielhaim/Boop) · **v2, active, in development** · Android and iOS messenger with one-to-one and group Marmot chats and direct WebRTC calls.
 - [BitPolito Hub](https://github.com/giancpl/bitpolito-app) · **v2, active, prototype** · Android team app for office check-ins and doorbell requests, using MarmotKit for private team operations.
 - [Buzz Marmot plugin](https://github.com/januszgrze/buzz-marmot-plugin) · **v2, active, experimental** · Adds an encrypted chat inbox to Buzz desktop using MDK's `wn` and `wnd`.
+- [Hagakure](https://gitworkshop.dev/npub16lrdq99ng2q4hg5ufre5f8j0qpealp8544vq4ctn2wqyrf4tk6uqn8mfeq/relay.ngit.dev/hagakure) · **v2, active, beta** · Android and iOS messenger with Marmot secure groups, NIP-17 DMs, group voice and a Cashu wallet; Android is a release candidate and iOS is on TestFlight. [Zapstore](https://zapstore.dev/apps/dev.hagakure.app).
+- [few.chat](https://github.com/941design/few.chat) · **v2, active, alpha** · Web group chat on the publisher's own Marmot engine packages, which are published on npm without a public source repository.
+- [NCC Browser](https://github.com/imattau/ncc-browser) · **v2, active, prototype** · Desktop and Android Nostr browser whose White Noise Companion extension is a side-panel Marmot messenger using marmot-ts.
+- [kernl](https://github.com/kernlize/web) · **v2, active, alpha** · Shell for sandboxed Nostr applets; its messaging module carries group messages over Marmot with marmot-ts. [Preview](https://kernl.run/app/?preview=1).
+- [Noscat](https://github.com/Letdown2491/noscat) · **v2, active** · Netcat-style device mesh for files, port forwarding, shells and chat; membership is a Marmot group on its own OpenMLS implementation, tested against MDK's `wn`. [Website](https://nos.cat).
 
 - [peoples.chat](https://github.com/peoples-chat/client) · **v2, active, proof of concept** · Messenger using MDK over Nostr relays. Two USB-connected MeshCore radios exchanged one-to-one text on a bench with the relay shut down. [Bench test](https://github.com/peoples-chat/client/pull/148) · [Preview signup](https://www.peoples.chat).
 
@@ -78,7 +83,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [wn-notify](https://github.com/jooray/wn-notify) · **v2, active** · Unofficial CLI for notifications and file delivery through a local `wn-agent`; one Python file using standard-library dependencies.
 
 - [frigate-marmot](https://github.com/marmot-protocol/frigate-marmot) · **v2, active** · Sends private Frigate camera person alerts, a snapshot followed by buffered video, to a White Noise group through MDK's `wn`/`wnd`; so far tested with synthetic events only.
-- [marmish](https://github.com/Epiphytic/marmish) · **v2, active, prototype** · Native Rust remote commands over Marmot; v0.2.2 is a corrective prerelease with documented keychain and lifecycle qualification gaps.
+- [marmish](https://github.com/Epiphytic/marmish) · **v2, active, prototype** · Native Rust remote commands over Marmot; v0.3.1 adds streaming, rsync remote-shell use and resumable file copy; both peers need v0.3.
 - [heterodyne-metaharness](https://github.com/Epiphytic/heterodyne-metaharness) · **v2, active, experimental** · Coding-agent control plane in early development; its `admind` service gives operators a Marmot recovery channel to a privileged admin agent through `wn-agent`.
 - [codr](https://github.com/tidley/codr) · **v2, active** · Connects existing HERDR sessions for OpenCode, Codex and Claude Code to White Noise on Linux/macOS, with images, local voice transcription and editable progress.
 - [mdk squared](https://github.com/samthomson/mdk-squared) · **v2, active, prototype** · Dashboard and weather-driven autopilot for home air-filter miners, controlled with slash commands in a Marmot group via marmot-ts; White Noise currently rejects its KeyPackages.
@@ -115,26 +120,6 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [Marmot specification](https://github.com/marmot-protocol/marmot) · **v2, active** · Protocol specification and migration guide.
 - [Transponder](https://github.com/marmot-protocol/transponder) · **v2, active** · Push notification service.
 
-## Marmot v1 · recently updated
-
-- [Bennu](https://github.com/machankura/bennu-kmp) · **v1, active, experimental** · Group chat with a threshold Bitcoin wallet. New rooms default to the legacy Marmot profile. [Android test build](https://bennu.8333.mobi/).
-- [ZapBook](https://github.com/codeswot/ZapBook) · **v1, active** · Social reading on Android/iOS with private reading circles, shared books and Lightning encouragement; uses marmot_dart 0.0.8.
-- [CodeDeck Next](https://github.com/JeroenOnNostr/codedeck-next-mobile) · **v1, active** · Android control for coding sessions on a paired laptop or VPS, with approvals and transcripts; NIP-17 and MDK 0.8 messaging coexist.
-- [Sovran](https://github.com/SovranBitcoin/Sovran) · **v1, active** · Cashu wallet with private chat through its vendored marmot-ts 0.4.0 integration.
-- [Pacto](https://github.com/covenant-gov/pacto-app) · **v1, active** · Community organizing app combining private messaging with governance and wallet tools; group messaging pins MDK 0.8.0.
-- [Pacto Bot API](https://github.com/covenant-gov/pacto-bot-api) · **v1, active** · Rust multi-bot daemon with JSON-RPC over local sockets or HTTP and a shared legacy MDK backend.
-- [Acceso Nostr](https://github.com/sedecim-com/nostr) · **v1, active, early release** · Nostr application/SDK stack with optional marmot-ts 0.5.1 groups and a custodial managed mode.
-- [Paytaca](https://github.com/paytaca/paytaca-app) · **v1, active** · Bitcoin Cash wallet with group messaging using its own legacy Marmot/ts-mls layer; source is available under a proprietary license.
-- [Nurunuru Android](https://github.com/toddsmith456/nurunuru-android) · **v1, active** · English Android fork of null--nostr with social feeds, Amber/passkey login and legacy MDK group chat.
-- [Grocery](https://github.com/Marc26z/nostr-grocery) · **v1, active** · Browser shopping lists and household pantry with private list chat through marmot-ts 0.5.1.
-
-- [Mantra](https://code.sigidli.com/mantra/mantra-kmp) · **v1, active, alpha** · Kotlin Multiplatform collaboration app for translation workgroups and threshold-signing approvals; its custom in-group private messages require changes in other clients. [Website](https://mantra.press/).
-
-- [Sonar](https://github.com/hedwig-corp/bitchat-to-sonar) · **v1, active** · Phone messaging over offline Bluetooth mesh or online Nostr, plus a Lightning wallet and nearby payments; desktop features differ.
-- [kiss-bdk](https://github.com/kkdao/kiss-bdk) · **v1, active, experimental** · BDK command-line wallet whose optional `marmot` feature passes shared silent-payment transactions between signers over MDK 0.8; test networks only.
-- [SplitNut](https://github.com/rademenezbtc/splitnut) · **v1, active, prototype** · Cashu mint whose keys are split 2-of-3 across guardians that coordinate in a Marmot group; wallets see a normal mint. Pins MDK 0.8.0.
-- [Moranduba](https://github.com/vzsoares/moranduba) · **v1, active** · Flutter group chat with encrypted video calls and screen share; its MLS engine vendors a patched MDK 0.8.0.
-
 ## Closed-source apps
 
 - [Mafrend](https://github.com/DestBro/mafrend-zapstore) · **unknown, active, alpha, closed-source** · Map-first chat with shared places, rich place cards, and time-limited location messages. [Founder contact](https://t.me/destme7).
@@ -157,49 +142,72 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 ## No recent public commits
 
 <details>
-<summary>17 projects · last commit dates</summary>
-
-### Apps and prototypes
-
-- [Pika](https://github.com/justinmoon/pika) · **v1, inactive, alpha** · Cross-platform prototype with voice calls and mobile polls; not for sensitive or production use · **2026-04-01**
-- [Marmota](https://github.com/dcadenas/marmota) · **v1, inactive, experimental** · Browser group chat with locally stored history, using the older TypeScript stack · **2026-03-09**
-- [tubestr-v2](https://github.com/Tubestr/tubestr-v2) · **v1, inactive, scaffold** · Family-video prototype with parent-managed child profiles; encrypted sharing and sync are unfinished · **2026-05-24**
-
-### Agents, automation, and services
+<summary>6 projects · last commit dates</summary>
 
 - [AgentNoise](https://github.com/nvk/agentnoise) · **adjacent, inactive** · Agent bridge using the old White Noise Rust daemon · **2026-06-27**
-- [Community OpenClaw plugin](https://github.com/tkhumush/openclaw-marmot) · **v1, inactive** · Community plugin for the older Marmot CLI · **2026-05-16**
-- [Community Hermes plugin](https://github.com/notmandatory/hermes-marmot) · **v1, inactive** · Older plugin using standalone Python bindings · **2026-05-27**
-- [Botburrow](https://github.com/marmot-protocol/botburrow) · **v1, inactive** · Bot bridge using the old White Noise Rust daemon · **2026-04-14**
-- [Burrow](https://github.com/CentauriAgent/burrow) · **v1, inactive** · Agent CLI/app with a legacy MDK pin · **2026-03-07**
-- [marmot-cli](https://github.com/kai-familiar/marmot-cli) · **v1, inactive** · Community CLI with an older MDK dependency · **2026-02-16**
-- [dockerized-marmot-cli](https://github.com/rphilbrdigits/dockerized-marmot-cli) · **v1, inactive** · Container wrapper for the older community CLI · **2026-03-02**
-- [marmot-server](https://github.com/nmadd57/marmot-server) · **v1, inactive** · REST service using MIP-era marmot-ts 0.4.0 · **2026-04-05**
-
-### Libraries and old examples
-
 - [Facet](https://github.com/marmot-protocol/facet) · **adjacent, inactive** · Nostr-native feature comparison boards. · **2026-07-24**
-
 - [RelayRider](https://github.com/davidjj999/relayrider) · **adjacent, inactive** · Browser relay evaluator with NIP-11 and synthetic KeyPackage publication/query probes; relay acceptance does not establish MLS validity · **2026-07-11**
-
-- [marmot-cs (legacy)](https://github.com/DavidGershony/marmot-cs) · **v1, inactive** · Former standalone MIP-era C# backend; Scramble now uses its in-repository `Scramble.Marmot` engine · **2026-06-04**
 - [openmls-sled-storage](https://github.com/marmot-protocol/openmls-sled-storage) · **adjacent, inactive** · Sled storage for OpenMLS · **2025-05-30**
 - [openmls-redb-storage](https://github.com/marmot-protocol/openmls-redb-storage) · **adjacent, inactive** · Redb storage for OpenMLS · **2025-01-21**
 - [openmls-lmdb-storage](https://github.com/marmot-protocol/openmls-lmdb-storage) · **adjacent, inactive** · LMDB storage for OpenMLS · **2025-01-12**
 
+</details>
+
+## Archive
+
+Marmot v1 projects and archived projects, kept for reference.
+
+### Marmot v1 · recently updated
+
+<details>
+<summary>15 projects still on Marmot v1</summary>
+
+- [Bennu](https://github.com/machankura/bennu-kmp) · **v1, active, experimental** · Group chat with a threshold Bitcoin wallet. New rooms default to the legacy Marmot profile. [Android test build](https://bennu.8333.mobi/).
+- [Pacto](https://github.com/covenant-gov/pacto-app) · **v1, active** · Community organizing app combining private messaging with governance and wallet tools; group messaging pins MDK 0.8.0.
+- [Pacto Bot API](https://github.com/covenant-gov/pacto-bot-api) · **v1, active** · Rust multi-bot daemon with JSON-RPC over local sockets or HTTP and a shared legacy MDK backend.
+- [Acceso Nostr](https://github.com/sedecim-com/nostr) · **v1, active, early release** · Nostr application/SDK stack with optional marmot-ts 0.5.1 groups and a custodial managed mode.
+- [Paytaca](https://github.com/paytaca/paytaca-app) · **v1, active** · Bitcoin Cash wallet with group messaging using its own legacy Marmot/ts-mls layer; source is available under a proprietary license.
+- [Nurunuru Android](https://github.com/toddsmith456/nurunuru-android) · **v1, active** · English Android fork of null--nostr with social feeds, Amber/passkey login and legacy MDK group chat.
+- [Grocery](https://github.com/Marc26z/nostr-grocery) · **v1, active** · Browser shopping lists and household pantry with private list chat through marmot-ts 0.5.1.
+- [qiqstr](https://github.com/untreu2/qiqstr) · **v1, active** · Nostr social client with native iOS and Android apps; Marmot DMs run through MDK 0.8 in its shared Rust core.
+- [Burrow](https://github.com/CentauriAgent/burrow) · **v1, active** · Agent CLI/app with a legacy MDK pin.
+- [Botburrow](https://github.com/marmot-protocol/botburrow) · **v1, active** · Bot bridge using the old White Noise Rust daemon.
+- [Mantra](https://code.sigidli.com/mantra/mantra-kmp) · **v1, active, alpha** · Kotlin Multiplatform collaboration app for translation workgroups and threshold-signing approvals; its custom in-group private messages require changes in other clients. [Website](https://mantra.press/).
+- [Sonar](https://github.com/hedwig-corp/bitchat-to-sonar) · **v1, active** · Phone messaging over offline Bluetooth mesh or online Nostr, plus a Lightning wallet and nearby payments; desktop features differ.
+- [kiss-bdk](https://github.com/kkdao/kiss-bdk) · **v1, active, experimental** · BDK command-line wallet whose optional `marmot` feature passes shared silent-payment transactions between signers over MDK 0.8; test networks only.
+- [SplitNut](https://github.com/rademenezbtc/splitnut) · **v1, active, prototype** · Cashu mint whose keys are split 2-of-3 across guardians that coordinate in a Marmot group; wallets see a normal mint. Pins MDK 0.8.0.
+- [Moranduba](https://github.com/vzsoares/moranduba) · **v1, active** · Flutter group chat with encrypted video calls and screen share; its MLS engine vendors a patched MDK 0.8.0.
 
 </details>
 
-## Archived and superseded
+### Marmot v1 · no recent public commits
 
 <details>
-<summary>12 historical projects</summary>
+<summary>11 projects · last commit dates</summary>
+
+- [Pika](https://github.com/justinmoon/pika) · **v1, inactive, alpha** · Cross-platform prototype with voice calls and mobile polls; not for sensitive or production use · **2026-04-01**
+- [ZapBook](https://github.com/codeswot/ZapBook) · **v1, inactive** · Social reading on Android/iOS with private reading circles and shared books; uses marmot_dart 0.0.8 · **2026-08-08**
+- [CodeDeck Next](https://github.com/JeroenOnNostr/codedeck-next-mobile) · **v1, inactive** · Android control for coding sessions on a paired laptop or VPS; NIP-17 and MDK 0.8 messaging coexist · **2026-08-10**
+- [Marmota](https://github.com/dcadenas/marmota) · **v1, inactive, experimental** · Browser group chat with locally stored history, using the older TypeScript stack · **2026-03-09**
+- [tubestr-v2](https://github.com/Tubestr/tubestr-v2) · **v1, inactive, scaffold** · Family-video prototype with parent-managed child profiles; encrypted sharing and sync are unfinished · **2026-05-24**
+- [Community OpenClaw plugin](https://github.com/tkhumush/openclaw-marmot) · **v1, inactive** · Community plugin for the older Marmot CLI · **2026-05-16**
+- [Community Hermes plugin](https://github.com/notmandatory/hermes-marmot) · **v1, inactive** · Older plugin using standalone Python bindings · **2026-05-27**
+- [marmot-cli](https://github.com/kai-familiar/marmot-cli) · **v1, inactive** · Community CLI with an older MDK dependency · **2026-02-16**
+- [dockerized-marmot-cli](https://github.com/rphilbrdigits/dockerized-marmot-cli) · **v1, inactive** · Container wrapper for the older community CLI · **2026-03-02**
+- [marmot-server](https://github.com/nmadd57/marmot-server) · **v1, inactive** · REST service using MIP-era marmot-ts 0.4.0 · **2026-04-05**
+- [marmot-cs (legacy)](https://github.com/DavidGershony/marmot-cs) · **v1, inactive** · Former standalone MIP-era C# backend; Scramble now uses its in-repository `Scramble.Marmot` engine · **2026-06-04**
+
+</details>
+
+### Archived and superseded
+
+<details>
+<summary>13 historical projects</summary>
 
 - [mdk-kotlin-example](https://github.com/marmot-protocol/mdk-kotlin-example) · **v1, archived** · Example for the obsolete Kotlin bindings
-
 - [mdk-python-example](https://github.com/marmot-protocol/mdk-python-example) · **v1, archived** · Example for the obsolete Python bindings
-
 - [wn-tui](https://github.com/marmot-protocol/wn-tui) · **v1, archived** · Deprecated; replaced by MDK's TUI.
+- [Sovran](https://github.com/SovranBitcoin/Sovran) · **v1, archived** · Cashu wallet that removed its White Noise chat and vendored marmot-ts on 2026-11-23.
 - [Flutter White Noise](https://github.com/marmot-protocol/whitenoise) · **v1, archived** · Former Flutter app, preserved at [flutter-final](https://github.com/marmot-protocol/whitenoise/tree/flutter-final).
 - [whitenoise-rs](https://github.com/marmot-protocol/whitenoise-rs) · **v1, archived** · Former Rust core and CLI; replaced by MDK.
 - [mdk-kotlin](https://github.com/marmot-protocol/mdk-kotlin) · **v1, archived** · Obsolete standalone Kotlin bindings.
@@ -214,7 +222,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 
 ## Contributing
 
-Suggest a project or correction with its canonical source, version evidence, and latest commit. Verified v1 projects are welcome in the v1 section; protocol generation alone is not an exclusion. Keep activity, maturity, source availability and released-build status separate. Update the [audit snapshot](data/catalog-audit.json) and run:
+Suggest a project or correction with its canonical source, version evidence, and latest commit. Verified v1 projects are listed in the [archive](#archive); protocol generation alone is not an exclusion. Keep activity, maturity, source availability and released-build status separate. Update the [audit snapshot](data/catalog-audit.json) and run:
 
 ```sh
 python3 scripts/check_catalog.py
@@ -226,7 +234,7 @@ python3 -m unittest discover -s tests -v
 | Label | Meaning |
 | --- | --- |
 | **v2** | Adopted post-MIP protocol |
-| **v1** | Older MIP-era protocol |
+| **v1** | Older MIP-era protocol; listed in the archive |
 | **unknown** | Protocol version unconfirmed |
 | **adjacent** | Supporting tool, not a messaging implementation |
 | **active** | Default-branch commit within 90 days |
@@ -237,9 +245,7 @@ python3 -m unittest discover -s tests -v
 
 Counts reflect the recently updated v2 listings above. Platform-specific clients and components in shared repositories count separately. Alpha and experimental projects are included; maturity and interoperability vary by entry.
 
-**Checked 2026-11-04.** All 89 repository records were refreshed against public default-branch metadata and pinned source evidence. Activity uses a 90-day window, not a maintenance guarantee. Shared repositories use repository-level activity; Mafrend activity covers public store metadata only. Protocol labels describe inspected source, not every released build or verified cross-client interoperability. See the [refresh report](docs/catalog-refresh-20261104.md) for changes and discovery limits.
-
-[November 27 release and discovery update](docs/catalog-verification.md) covers the entries rechecked since the full refresh.
+**Checked 2026-11-29.** All 113 repository records were refreshed against public default-branch metadata and pinned source evidence. Activity uses a 90-day window, not a maintenance guarantee. Shared repositories use repository-level activity; Mafrend activity covers public store metadata only. Protocol labels describe inspected source, not every released build or verified cross-client interoperability. See the [refresh report](docs/catalog-refresh-20261129.md) for changes and discovery limits.
 
 Versions describe source, not every shipped release or tested compatibility. **Marmot v1 and v2 are not interchangeable.** Package names, app versions, and audit formats are not protocol versions. Alpha and experimental labels describe maturity.
 

@@ -152,16 +152,19 @@ def check_catalog(text: str, audit: dict) -> list[str]:
 
     seen = set()
     entry_urls = set()
-    section = ""
+    section = top = ""
     section_for = {
         ("active", "v2"): "Marmot v2 · recently updated",
-        ("active", "v1"): "Marmot v1 · recently updated",
+        ("active", "v1"): "Archive · Marmot v1 · recently updated",
+        ("inactive", "v1"): "Archive · Marmot v1 · no recent public commits",
         ("active", "unknown"): "Closed-source apps",
         ("active", "adjacent"): "Supporting tools · recently updated",
     }
     for number, line in enumerate(text.splitlines(), 1):
         if line.startswith("## "):
-            section = line[3:].replace(" — ", " · ")
+            section = top = line[3:].replace(" — ", " · ")
+        elif line.startswith("### ") and top == "Archive":
+            section = f"Archive · {line[4:]}"
         if not (line.startswith("- [") and "](https://" in line):
             continue
         match = re.match(r"- \[[^\]]+\]\((https://[^)]+)\) [—·] \*\*([^*]+)\*\* [—·] ", line)
@@ -191,7 +194,7 @@ def check_catalog(text: str, audit: dict) -> list[str]:
             errors.append(f"inactive entry must show last commit date: {url}")
         expected_section = section_for.get(tuple(reversed(labels[:2]))) or {
             "inactive": "No recent public commits",
-            "archived": "Archived and superseded",
+            "archived": "Archive · Archived and superseded",
             "unverified": "Source unavailable at the last check",
         }.get(labels[1])
         if section != expected_section:
@@ -207,7 +210,7 @@ def check_catalog(text: str, audit: dict) -> list[str]:
         if fragment not in text:
             errors.append(f"missing current first-party entry: {fragment}")
     legend = text.find("## What the labels mean")
-    if legend < text.find("## Archived and superseded") or legend < 0:
+    if legend < text.find("### Archived and superseded") or legend < 0:
         errors.append("legend must follow the catalog")
     if f"**Checked {checked.date().isoformat()}.**" not in text:
         errors.append("README audit date must match the snapshot")

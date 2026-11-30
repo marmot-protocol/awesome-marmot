@@ -142,11 +142,22 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(any("activity should be active" in e for e in self.check()))
 
     def test_bad_or_future_commit_dates_fail(self):
-        for value in ("not-a-date", "2026-10-02T00:00:00Z", "2026-09-30T00:00:00"):
+        record = self.audit["repositories"][0]
+        checked = dt.datetime.fromisoformat(
+            record.get("checked_at", self.audit["checked_at"]).replace("Z", "+00:00")
+        )
+        future = (checked + dt.timedelta(days=1)).isoformat()
+        cases = (
+            ("not-a-date", "Invalid isoformat string"),
+            (future, "invalid or future commit timestamp"),
+            ("2026-09-30T00:00:00", "invalid or future commit timestamp"),
+        )
+        for value, message in cases:
             with self.subTest(value=value):
                 audit = copy.deepcopy(self.audit)
                 audit["repositories"][0]["last_commit_at"] = value
-                self.assertTrue(self.check(audit=audit))
+                errors = self.check(audit=audit)
+                self.assertTrue(any(record["repository"] in e and message in e for e in errors), errors)
 
     def test_unavailable_source_has_no_invented_commit(self):
         record = {
@@ -190,6 +201,14 @@ class CatalogTests(unittest.TestCase):
     def test_active_entry_cannot_be_hidden_in_legacy_section(self):
         text = self.text.replace("## Supporting tools · recently updated", "## No recent public commits")
         self.assertTrue(any("wrong section" in e for e in self.check(text=text)))
+
+    def test_v1_entries_stay_in_the_archive(self):
+        bennu = next(l for l in self.text.splitlines() if l.startswith("- [Bennu]"))
+        pika = next(l for l in self.text.splitlines() if l.startswith("- [Pika]"))
+        for line, heading in ((bennu, "### Apps\n"), (pika, "## No recent public commits\n")):
+            with self.subTest(entry=line[:12]):
+                text = self.text.replace(line + "\n", "").replace(heading, heading + "\n" + line + "\n", 1)
+                self.assertTrue(any("wrong section" in e for e in self.check(text=text)))
 
     def test_duplicate_entry_is_rejected(self):
         line = next(l for l in self.text.splitlines() if l.startswith("- [Pika]"))
@@ -249,16 +268,21 @@ class CatalogTests(unittest.TestCase):
                 self.assertGreater(self.text.index(phrase), notes)
 
     def test_older_sections_are_collapsible_without_dropping_entries(self):
-        self.assertEqual(self.text.count("<details>"), 2)
-        self.assertEqual(self.text.count("</details>"), 2)
-        inactive = sum(r["activity"] == "inactive" for r in self.audit["repositories"])
-        archived = sum(r["activity"] == "archived" for r in self.audit["repositories"])
-        self.assertIn(f"<summary>{inactive} projects · last commit dates</summary>", self.text)
+        self.assertEqual(self.text.count("<details>"), 4)
+        self.assertEqual(self.text.count("</details>"), 4)
+        records = self.audit["repositories"]
+        inactive = sum(r["activity"] == "inactive" and r["generation"] != "v1" for r in records)
+        inactive_v1 = sum(r["activity"] == "inactive" and r["generation"] == "v1" for r in records)
+        active_v1 = sum(r["activity"] == "active" and r["generation"] == "v1" for r in records)
+        archived = sum(r["activity"] == "archived" for r in records)
+        self.assertEqual(self.text.count(f"<summary>{inactive} projects · last commit dates</summary>"), 1)
+        self.assertIn(f"<summary>{inactive_v1} projects · last commit dates</summary>", self.text)
+        self.assertIn(f"<summary>{active_v1} projects still on Marmot v1</summary>", self.text)
         self.assertIn(f"<summary>{archived} historical projects</summary>", self.text)
         self.assertEqual(self.check(), [])
 
     def test_overview_counts_match_v2_listings(self):
-        v2 = self.text[self.text.index("## Marmot v2 · recently updated"):self.text.index("## Marmot v1")]
+        v2 = self.text[self.text.index("## Marmot v2 · recently updated"):self.text.index("## Closed-source apps")]
         sections = {
             heading.strip(): sum(line.startswith("- [") for line in body.splitlines())
             for heading, body in (part.split("\n", 1) for part in v2.split("\n### ")[1:])
