@@ -25,6 +25,10 @@ class CatalogTests(unittest.TestCase):
     def test_reviewed_inventory_passes(self):
         self.assertEqual(self.check(), [])
 
+    def test_retired_mdk_connector_link_is_rejected(self):
+        text = self.text + "\n[Goose](https://github.com/marmot-protocol/mdk/tree/master/integrations/goose/marmot)\n"
+        self.assertIn("retired MDK connector link; use Marmot Agents installers", self.check(text=text))
+
     def test_previous_repositories_are_retained_or_explicitly_removed(self):
         urls = [r["repository"] for r in self.audit["repositories"]]
         self.assertEqual(len(set(urls)), len(urls))

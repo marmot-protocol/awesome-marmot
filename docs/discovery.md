@@ -1,6 +1,6 @@
 # Weekly discovery runbook
 
-The weekly job is a conservative intake queue, not an auto-publisher.
+The weekly GitHub Actions workflow is manually disabled. Its [last scheduled run](https://github.com/marmot-protocol/awesome-marmot/actions/runs/32013012756) was August 17, 2026. Use the local command or [manual cross-forge sweep](#manual-cross-forge-sweeps) for discovery. The workflow below describes what runs when the action is enabled.
 
 ## Sources and trust boundaries
 
