@@ -202,13 +202,15 @@ def check_catalog(text: str, audit: dict) -> list[str]:
     for key in repositories.keys() - seen:
         errors.append(f"audited repository missing from catalog: {key}")
 
-    required = (
-        "Marmot for Hermes", "Marmot for OpenClaw", "wn-codex", "wn-claude",
-        "wn-opencode", "wn-pi", "wn-goose", "https://github.com/marmot-protocol/mdk/tree/master/crates/cli",
-    )
-    for fragment in required:
-        if fragment not in text:
-            errors.append(f"missing current first-party entry: {fragment}")
+    agents = "https://github.com/marmot-protocol/marmot-agents"
+    cli = "https://github.com/marmot-protocol/mdk/tree/master/crates/cli"
+    for url in (agents, cli):
+        if url not in entry_urls:
+            errors.append(f"missing current first-party entry: {url}")
+    if f"]({agents}/tree/master/install)" not in text:
+        errors.append("missing Marmot Agents install directory")
+    if "https://github.com/marmot-protocol/mdk/tree/master/integrations/" in text:
+        errors.append("retired MDK connector link; use Marmot Agents installers")
     legend = text.find("## What the labels mean")
     if legend < text.find("### Archived and superseded") or legend < 0:
         errors.append("legend must follow the catalog")
