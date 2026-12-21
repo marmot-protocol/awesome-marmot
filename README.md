@@ -6,7 +6,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 
 | 💬 Client apps | 📚 SDKs and libraries | 🤖 Agent integrations |
 | :---: | :---: | :---: |
-| **46** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **12** [integrations](#agents-and-automation) |
+| **50** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **13** [integrations](#agents-and-automation) |
 
 ## Start here
 
@@ -30,6 +30,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [amy](https://github.com/vitorpamplona/amethyst/tree/main/cli) · **v2, active** · Amethyst from the terminal: post public notes, send private DMs, and manage Marmot groups with scriptable JSON output.
 - [Boop](https://github.com/orielhaim/Boop) · **v2, active, in development** · Android and iOS messenger with one-to-one and group Marmot chats and direct WebRTC calls.
 - [Buzz Marmot plugin](https://github.com/januszgrze/buzz-marmot-plugin) · **v2, active, experimental** · Adds an encrypted chat inbox to Buzz desktop using MDK's `wn` and `wnd`.
+- [Civilist](https://github.com/civil-ist/civilist-kmp) · **v2, active** · Android, iOS and desktop group chat forked from Giza. A quorum can sign group decisions and authorize subgroups. [Essay](https://civil.ist/essay/).
 - [few.chat](https://github.com/941design/few.chat) · **v2, active, alpha** · Web group chat on the publisher's own Marmot engine packages, which are published on npm without a public source repository.
 - [Giza](https://github.com/civil-ist/giza-kmp) · **v2, active, experimental** · Android, iOS and desktop group chat forked from Bennu, with threshold group signatures. New rooms default to the current Marmot profile.
 - [Groundhog](https://github.com/chebizarro/nostrc/tree/master/gnome/groundhog) · **v2, active, alpha** · GNOME messenger with Marmot encrypted groups, NIP-17 private messages, and local Grotto or remote NIP-46 signing. [Download 0.13.1-alpha3](https://github.com/chebizarro/nostrc/releases/tag/groundhog-v0.13.1-alpha3).
@@ -38,8 +39,10 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [kernl](https://github.com/kernlize/web) · **v2, active, alpha** · Shell for sandboxed Nostr applets; its messaging module carries group messages over Marmot with marmot-ts. [Preview](https://kernl.run/app/?preview=1).
 - [marmots-web-chat](https://github.com/marmot-protocol/marmots-web-chat) · **v2, active** · React browser-chat example using current marmot-ts identity proofs and browser device slots; older groups have a read-only migration path.
 - [MDK CLI and TUI](https://github.com/marmot-protocol/mdk/tree/master/crates/cli) · **v2, active** · Keyboard-driven terminal chat with `wn`; JSON commands and the `wnd` background daemon also suit scripts and agents.
+- [MiniPod](https://github.com/MiniPodNet/MiniPod) · **v2, active** · Voice-first Nostr social app for Android, iOS and the web. Private group chats use Marmot. [Website](https://minipod.net).
 - [moyu](https://github.com/tsgx1990/moyu) · **v2, active** · CLI/TUI and desktop messenger using an MDK fork with SOCKS5 support; in maintenance mode.
 - [NCC Browser](https://github.com/imattau/ncc-browser) · **v2, active, prototype** · Desktop and Android Nostr browser with a Marmot chat sidebar on marmot-ts and a native MDK host adapter.
+- [Noroshi](https://github.com/Itokichi0000/nostr-client) · **v2, active** · Japanese and English Nostr client for iPhone, Android, web and macOS with Marmot group chat and encrypted photo and video sharing. [Install](https://github.com/Itokichi0000/nostr-client/blob/main/INSTALL.md).
 - [PDCN](https://github.com/zxztom/pdcn) · **v2, active, experimental, modified MDK** · Group messenger with a separate identity per group and custom transports and invitations. The v0.31 release uses a modified MDK 0.19.0. Compatibility with other clients is unverified. [Source archive and builds](https://github.com/zxztom/pdcn/releases/tag/v0.31).
 - [peoples.chat](https://github.com/peoples-chat/client) · **v2, active, proof of concept** · Messenger using MDK over Nostr relays, with a MeshCore fallback for one-to-one text over Bluetooth or USB. [v0.1.13 builds](https://github.com/peoples-chat/client/releases/tag/v0.1.13) · [Radio lab](https://github.com/peoples-chat/client/blob/main/docs/radio-lab.md).
 - [Scramble](https://github.com/DavidGershony/Scramble) · **v2, active** · Desktop and Android chat with voice messages, encrypted file sharing, Amber login, and switchable themes.
@@ -71,6 +74,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 #### Teams, events and devices
 
 - [BitPolito Hub](https://github.com/BitPolito/bitpolito-app) · **v2, active, prototype** · Android team app for office check-ins and doorbell requests, using MarmotKit for private team operations.
+- [CyberSlate](https://github.com/PlebeiusGaragicus/cyberslate) · **v2, active, source only** · Software for the Kobo Libra Colour with a White Noise chat interface backed by MDK’s C API.
 - [FMDtr](https://gitlab.com/Kalle/fmdtr-android) · **v2, active** · Find, ring, or remotely wipe an Android device via Marmot, SMS, or a web interface; its Marmot bridge pins the post-MIP MDK crate family.
 - [Haven](https://github.com/mehmetefeumit/Haven-App) · **v2, active, beta** · Android/iOS location sharing in private circles, with your choice of relays and no phone-number signup.
 - [I Hear You](https://github.com/jooray/i-hear-you) · **v2, active** · Android companion for GN hearing aids that sends recorded and transcribed voice notes to White Noise groups using MarmotKit 0.18.0. [Android v0.3.3](https://github.com/jooray/i-hear-you/releases/tag/v0.3.3).
@@ -81,6 +85,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 
 ### Agents and automation
 
+- [Burrowguard](https://github.com/kravens/burrowguard) · **v2, active** · Bitcoin and Lightning node monitoring that sends alerts to White Noise through MDK’s `wn` and `wnd` or the older `wn-agent` connector.
 - [codr](https://github.com/tidley/codr) · **v2, active** · Connects existing HERDR sessions for OpenCode, Codex and Claude Code to White Noise on Linux/macOS, with images, local voice transcription and editable progress.
 - [Emissary](https://github.com/modus-lisp/emissary) · **v2, active, experimental** · Research execution agent with optional cl-marmot transport; unpinned dependency and shell-equivalent authority.
 - [frigate-marmot](https://github.com/marmot-protocol/frigate-marmot) · **v2, active** · Sends private Frigate camera person alerts, a snapshot followed by buffered video, to a White Noise group through MDK's `wn`/`wnd`; so far tested with synthetic events only.
@@ -239,7 +244,7 @@ python3 -m unittest discover -s tests -v
 
 Counts reflect the recently updated v2 listings above. Platform-specific clients and components in shared repositories count separately. Alpha and experimental projects are included; maturity and interoperability vary by entry.
 
-**Checked 2026-12-15.** The snapshot covers 127 repositories. Activity comes from public default-branch commits within 90 days. Shared repositories use repository-level activity, and Mafrend activity covers its public store metadata. Activity is not a maintenance guarantee. See the [refresh report](docs/catalog-refresh-20261215.md) for the changes and discovery limits.
+**Checked 2026-12-15.** The full audit covered 127 repositories. The [December 21 discovery report](docs/catalog-refresh-20261221.md) adds five source checks and brings the snapshot to 132 repositories. Activity comes from public default-branch commits within 90 days. Shared repositories use repository-level activity, and Mafrend activity covers its public store metadata. Activity is not a maintenance guarantee. See the [refresh report](docs/catalog-refresh-20261215.md) for the changes and discovery limits.
 
 Versions describe source, not every shipped release or tested compatibility. **Marmot v1 and v2 are not interchangeable.** Package names, app versions, and audit formats are not protocol versions. Alpha and experimental labels describe maturity.
 
