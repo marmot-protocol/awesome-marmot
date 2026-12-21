@@ -2304,6 +2304,109 @@
         "https://github.com/futpib/filestr/blob/1ad4632ce21fce24a886e6bd2b757339eb134632/filestr-chat/Cargo.toml",
         "https://github.com/futpib/filestr/blob/1ad4632ce21fce24a886e6bd2b757339eb134632/filestr-chat/src/mls.rs"
       ]
+    },
+    {
+      "repository": "https://github.com/civil-ist/civilist-kmp",
+      "default_branch": "civilist",
+      "commit": "38e6eb885ba6e8e9cb7ea3fec08bff0170848759",
+      "last_commit_at": "2026-12-21T13:56:36Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/civil-ist/civilist-kmp/tree/38e6eb885ba6e8e9cb7ea3fec08bff0170848759",
+      "note": "Giza fork using the current Marmot app-component profile. Group members can use quorum signatures for group decisions and certify subgroups. The source targets Android, iOS and desktop.",
+      "checked_at": "2026-12-21T14:32:34+00:00",
+      "generation_evidence": [
+        "https://github.com/civil-ist/civilist-kmp/blob/38e6eb885ba6e8e9cb7ea3fec08bff0170848759/civilist-marmot-core/src/commonMain/kotlin/ist/civil/compose/managers/MlsGroupProfile.kt"
+      ],
+      "feature_evidence": [
+        "https://github.com/civil-ist/civilist-kmp/blob/38e6eb885ba6e8e9cb7ea3fec08bff0170848759/README.md",
+        "https://github.com/civil-ist/civilist-kmp/blob/38e6eb885ba6e8e9cb7ea3fec08bff0170848759/docs/civilist-fork.md"
+      ]
+    },
+    {
+      "repository": "https://github.com/MiniPodNet/MiniPod",
+      "default_branch": "main",
+      "commit": "88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4",
+      "last_commit_at": "2026-12-19T20:15:15Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/MiniPodNet/MiniPod/tree/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4",
+      "note": "The browser group chat uses marmot-ts 0.10.0. Android and iOS use MarmotKit 0.23.0.",
+      "checked_at": "2026-12-21T14:32:34+00:00",
+      "generation_evidence": [
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/web/package.json",
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/ios/scripts/fetch-marmotkit.sh",
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/android/app/build.gradle.kts"
+      ],
+      "feature_evidence": [
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/README.md",
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/web/src/mp/core/marmot.ts",
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/ios/MiniPod/Core/Services/MarmotService.swift",
+        "https://github.com/MiniPodNet/MiniPod/blob/88e27b5b9c9219855f797e1e4cc04c2c3c8bd9d4/android/app/src/main/java/net/minipod/android/core/services/MarmotService.kt"
+      ]
+    },
+    {
+      "repository": "https://github.com/Itokichi0000/nostr-client",
+      "default_branch": "main",
+      "commit": "44174b2543d4147b3d33b5a19754a3344d95b23a",
+      "last_commit_at": "2026-12-16T03:57:37Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/Itokichi0000/nostr-client/tree/44174b2543d4147b3d33b5a19754a3344d95b23a",
+      "note": "Uses marmot-ts 0.9.0 for v2 groups. The app integrates group chat and encrypted photo and video sharing.",
+      "checked_at": "2026-12-21T14:32:34+00:00",
+      "generation_evidence": [
+        "https://github.com/Itokichi0000/nostr-client/blob/44174b2543d4147b3d33b5a19754a3344d95b23a/package.json",
+        "https://github.com/Itokichi0000/nostr-client/blob/44174b2543d4147b3d33b5a19754a3344d95b23a/src/nostr/marmot/state.ts"
+      ],
+      "feature_evidence": [
+        "https://github.com/Itokichi0000/nostr-client/blob/44174b2543d4147b3d33b5a19754a3344d95b23a/README.md",
+        "https://github.com/Itokichi0000/nostr-client/blob/44174b2543d4147b3d33b5a19754a3344d95b23a/src/nostr/marmot/engine.ts",
+        "https://github.com/Itokichi0000/nostr-client/blob/44174b2543d4147b3d33b5a19754a3344d95b23a/src/nostr/marmot/transfer.ts"
+      ]
+    },
+    {
+      "repository": "https://github.com/PlebeiusGaragicus/cyberslate",
+      "default_branch": "main",
+      "commit": "0a34cfac614eded63d732cae4c3f87ce75ce1cf9",
+      "last_commit_at": "2026-12-21T02:08:53Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/PlebeiusGaragicus/cyberslate/tree/0a34cfac614eded63d732cae4c3f87ce75ce1cf9",
+      "note": "The source-only e-reader software includes a White Noise messaging interface and a helper built on MDK's v0.14.0 C interface. Device behavior was outside this check.",
+      "checked_at": "2026-12-21T14:32:34+00:00",
+      "generation_evidence": [
+        "https://github.com/PlebeiusGaragicus/cyberslate/blob/0a34cfac614eded63d732cae4c3f87ce75ce1cf9/device/whitenoise/src/wnkit.c"
+      ],
+      "feature_evidence": [
+        "https://github.com/PlebeiusGaragicus/cyberslate/blob/0a34cfac614eded63d732cae4c3f87ce75ce1cf9/README.md",
+        "https://github.com/PlebeiusGaragicus/cyberslate/blob/0a34cfac614eded63d732cae4c3f87ce75ce1cf9/docs/guide/messages.md",
+        "https://github.com/PlebeiusGaragicus/cyberslate/blob/0a34cfac614eded63d732cae4c3f87ce75ce1cf9/src/apps/messages/app_whitenoise.c"
+      ]
+    },
+    {
+      "repository": "https://github.com/kravens/burrowguard",
+      "default_branch": "master",
+      "commit": "86780a835df92712cd58845dd618db55b9a1f7ec",
+      "last_commit_at": "2026-12-21T11:36:11Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/kravens/burrowguard/tree/86780a835df92712cd58845dd618db55b9a1f7ec",
+      "note": "The White Noise transport can use MDK 0.24+ through wn and wnd, or the MDK 0.19 agent connector. Source inspection covered the notification transport.",
+      "checked_at": "2026-12-21T14:32:34+00:00",
+      "generation_evidence": [
+        "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/burrowguard/transport.py",
+        "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/config.example.toml"
+      ],
+      "feature_evidence": [
+        "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/README.md",
+        "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/docs/setup.md"
+      ]
     }
   ],
   "removed_repositories": [
