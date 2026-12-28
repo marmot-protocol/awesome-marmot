@@ -2407,6 +2407,47 @@
         "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/README.md",
         "https://github.com/kravens/burrowguard/blob/86780a835df92712cd58845dd618db55b9a1f7ec/docs/setup.md"
       ]
+    },
+    {
+      "repository": "https://github.com/mptfire/firewisp-web",
+      "default_branch": "main",
+      "commit": "78a69f6f27837380c991cb0c6e28edce5ac3b817",
+      "last_commit_at": "2026-12-28T12:53:50Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/mptfire/firewisp-web/tree/78a69f6f27837380c991cb0c6e28edce5ac3b817",
+      "note": "The lockfile resolves marmot-ts 0.10.0 for experimental opt-in Marmot group chat in Messages with a group panel and distinct direct-message protocol. The public site responds.",
+      "checked_at": "2026-12-28T15:48:19+00:00",
+      "generation_evidence": [
+        "https://github.com/mptfire/firewisp-web/blob/78a69f6f27837380c991cb0c6e28edce5ac3b817/package.json",
+        "https://github.com/mptfire/firewisp-web/blob/78a69f6f27837380c991cb0c6e28edce5ac3b817/package-lock.json"
+      ],
+      "feature_evidence": [
+        "https://github.com/mptfire/firewisp-web/blob/78a69f6f27837380c991cb0c6e28edce5ac3b817/src/pages/MessagesPage.tsx#L4407-L4430",
+        "https://github.com/mptfire/firewisp-web/blob/78a69f6f27837380c991cb0c6e28edce5ac3b817/src/components/chat/MarmotGroupPanel.tsx#L56-L69",
+        "https://github.com/mptfire/firewisp-web/blob/78a69f6f27837380c991cb0c6e28edce5ac3b817/src/messaging/marmot/marmotRuntime.ts"
+      ]
+    },
+    {
+      "repository": "https://github.com/Sri8397/suvidha-expenses",
+      "default_branch": "main",
+      "commit": "ec6e270d12d30cd5ddaaff14069ba02a01d8b181",
+      "last_commit_at": "2026-12-23T23:57:02Z",
+      "generation": "v2",
+      "activity": "active",
+      "archived": false,
+      "source": "https://github.com/Sri8397/suvidha-expenses/tree/ec6e270d12d30cd5ddaaff14069ba02a01d8b181",
+      "note": "The Android spending and bill-splitting app pins marmot-jvm 2.2.1 for shared ledgers and group chats. Public v1.0.5 is a debug APK labeled Suvidha Local.",
+      "checked_at": "2026-12-28T15:48:19+00:00",
+      "generation_evidence": [
+        "https://github.com/Sri8397/suvidha-expenses/blob/ec6e270d12d30cd5ddaaff14069ba02a01d8b181/app/build.gradle.kts#L110",
+        "https://github.com/vitorpamplona/marmot-kmp/blob/ac59b94cf7b111de581d4043697b1975211251d4/marmot/src/jvmAndroidTest/kotlin/com/vitorpamplona/marmot/appComponents/AppDataDictionaryInteropTest.kt#L48-L59"
+      ],
+      "feature_evidence": [
+        "https://github.com/Sri8397/suvidha-expenses/blob/ec6e270d12d30cd5ddaaff14069ba02a01d8b181/README.md",
+        "https://github.com/Sri8397/suvidha-expenses/blob/ec6e270d12d30cd5ddaaff14069ba02a01d8b181/app/src/main/java/com/just_sri/suvidha/expenses/sync/PeerSplitRelaySync.kt"
+      ]
     }
   ],
   "removed_repositories": [
