@@ -6,7 +6,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 
 | 💬 Client apps | 📚 SDKs and libraries | 🤖 Agent integrations |
 | :---: | :---: | :---: |
-| **50** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **13** [integrations](#agents-and-automation) |
+| **52** [clients](#apps) | **9** [library entries](#sdks-and-libraries) | **13** [integrations](#agents-and-automation) |
 
 ## Start here
 
@@ -32,6 +32,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [Buzz Marmot plugin](https://github.com/januszgrze/buzz-marmot-plugin) · **v2, active, experimental** · Adds an encrypted chat inbox to Buzz desktop using MDK's `wn` and `wnd`.
 - [Civilist](https://github.com/civil-ist/civilist-kmp) · **v2, active** · Android, iOS and desktop group chat forked from Giza. A quorum can sign group decisions and authorize subgroups. [Essay](https://civil.ist/essay/).
 - [few.chat](https://github.com/941design/few.chat) · **v2, active, alpha** · Web group chat on the publisher's own Marmot engine packages, which are published on npm without a public source repository.
+- [Fire Wisp](https://github.com/mptfire/firewisp-web) · **v2, active, experimental** · Nostr browser client with social feeds, Web of Trust, and experimental opt-in Marmot group chat. [Web app](https://firewisp.de/).
 - [Giza](https://github.com/civil-ist/giza-kmp) · **v2, active, experimental** · Android, iOS and desktop group chat forked from Bennu, with threshold group signatures. New rooms default to the current Marmot profile.
 - [Groundhog](https://github.com/chebizarro/nostrc/tree/master/gnome/groundhog) · **v2, active, alpha** · GNOME messenger with Marmot encrypted groups, NIP-17 private messages, and local Grotto or remote NIP-46 signing. [Download 0.13.1-alpha3](https://github.com/chebizarro/nostrc/releases/tag/groundhog-v0.13.1-alpha3).
 - [Hagakure](https://gitworkshop.dev/npub16lrdq99ng2q4hg5ufre5f8j0qpealp8544vq4ctn2wqyrf4tk6uqn8mfeq/relay.ngit.dev/hagakure) · **v2, active, beta** · Android and iOS messenger with Marmot secure groups, NIP-17 DMs, group voice and a Cashu wallet; Android is a release candidate and iOS is on TestFlight. [Zapstore](https://zapstore.dev/apps/dev.hagakure.app).
@@ -70,6 +71,7 @@ Projects for private group messaging with [Marmot](https://github.com/marmot-pro
 - [Sessions Wallet](https://github.com/btcsessions/Sessions-Wallet) · **v2, active, alpha** · Bitcoin wallet with Marmot-encrypted group-wallet coordination on Android and desktop; early mainnet alpha, unaudited.
 - [Shroud](https://github.com/CypherCommons/shroud) · **v2, active, prototype** · Silent-payments wallet for iOS and Android. One-to-one Marmot chat uses identities derived from silent-payment keys and supports payment requests. [Merged implementation](https://github.com/CypherCommons/shroud/pull/233).
 - [SliceWyse](https://github.com/TheGandabherunda/SliceWyse) · **v2, active** · Browser expense splitter that syncs expenses and payments in Marmot groups using marmot-ts 0.9.0.
+- [Suvidha Expenses](https://github.com/Sri8397/suvidha-expenses) · **v2, active, debug build** · Android spending tracker and bill splitter using Marmot for shared ledgers and group chats. [Android v1.0.5 debug build](https://github.com/Sri8397/suvidha-expenses/releases/tag/v1.0.5).
 
 #### Teams, events and devices
 
@@ -244,7 +246,7 @@ python3 -m unittest discover -s tests -v
 
 Counts reflect the recently updated v2 listings above. Platform-specific clients and components in shared repositories count separately. Alpha and experimental projects are included; maturity and interoperability vary by entry.
 
-**Checked 2026-12-15.** The full audit covered 127 repositories. The [December 21 discovery report](docs/catalog-refresh-20261221.md) adds five source checks and brings the snapshot to 132 repositories. Activity comes from public default-branch commits within 90 days. Shared repositories use repository-level activity, and Mafrend activity covers its public store metadata. Activity is not a maintenance guarantee. See the [refresh report](docs/catalog-refresh-20261215.md) for the changes and discovery limits.
+**Checked 2026-12-15.** December 15 remains the last full audit at 127 repositories, with [December 21](docs/catalog-refresh-20261221.md) and [December 28](docs/catalog-refresh-20261228.md) updates reaching 134 repositories. Activity comes from public default-branch commits within 90 days. Shared repositories use repository-level activity, and Mafrend activity covers its public store metadata. Activity is not a maintenance guarantee. See the [refresh report](docs/catalog-refresh-20261215.md) for the changes and discovery limits.
 
 Versions describe source, not every shipped release or tested compatibility. **Marmot v1 and v2 are not interchangeable.** Package names, app versions, and audit formats are not protocol versions. Alpha and experimental labels describe maturity.
 
